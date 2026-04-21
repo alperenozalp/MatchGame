@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b52d13f6f227b464fa616a23e786c02c, type: 3}
+  m_Name: BlockConfig
+  m_EditorClassIdentifier: Assembly-CSharp::BlockConfig
+  colors:
+  - normal: {fileID: -4624011131410558117, guid: 5b2edf090c723a54a9c0fb06e90bf0ad, type: 3}
+    iconA: {fileID: -8923791490832965560, guid: 0406332828575f843b48daa58f38ba3f, type: 3}
+    iconB: {fileID: -812536794617419617, guid: d59521d537794e44eb7073bfd197634b, type: 3}
+    iconC: {fileID: -2915790821876642617, guid: 3d52f16a16a85224aa842f2feb2c5e6e, type: 3}
+  - normal: {fileID: -7364823422338184377, guid: 322273db5cd2f584583a0cd68e232c14, type: 3}
+    iconA: {fileID: 3291406690555587084, guid: a910fcf0c43897e43b2716e471495344, type: 3}
+    iconB: {fileID: -2176861220364285743, guid: ea7ca1f67b4efa84385ba156d2df957f, type: 3}
+    iconC: {fileID: 6787462199040882907, guid: c6fb69fd9812bc444a79670c2d8ace00, type: 3}
+  - normal: {fileID: 742919511911846744, guid: 755e66d506091554897fb820aec609c2, type: 3}
+    iconA: {fileID: 3519922619171193912, guid: ccce89e383a4e844eabbde9b0a23aadd, type: 3}
+    iconB: {fileID: -578229812787739823, guid: c871d115a0f07d243ac99c5665b4cb2e, type: 3}
+    iconC: {fileID: -7755864299962720444, guid: 78fcf401e475544478b4e9d79011e95c, type: 3}
+  - normal: {fileID: 8161472552560778960, guid: 3bf3356cceb976f408a96d1a5d4b82a8, type: 3}
+    iconA: {fileID: -6416537123964203564, guid: 19c0b8bb16ff106498582c5c388f8367, type: 3}
+    iconB: {fileID: -2693315669398477313, guid: 690a296e447558e449e5c1b8c0ddaddb, type: 3}
+    iconC: {fileID: 1386842339749069192, guid: 8b7eac4c3816e334bb552d369b4501ba, type: 3}
+  - normal: {fileID: 887387325851772620, guid: f49c317397a79cb419dafe40c23f0cde, type: 3}
+    iconA: {fileID: 5413993767572339121, guid: f2a186903c5de0748887c78cdc8593ba, type: 3}
+    iconB: {fileID: -8329150480449018202, guid: 0c345ecdcc1bb1a448e61abc5b2d5503, type: 3}
+    iconC: {fileID: -257787592545182917, guid: 683bff2d74ca44e4e93976125b9c9a74, type: 3}
+  - normal: {fileID: 7985042018138347892, guid: d686fce75fa95c44386e2203b2f1616f, type: 3}
+    iconA: {fileID: 414921610477409366, guid: 1d52002ee2df0094a9b503daab8eba93, type: 3}
+    iconB: {fileID: -6038182108957047188, guid: 988f18282a4061b4b90d478c2566f2cb, type: 3}
+    iconC: {fileID: -7586140276444505714, guid: fa8bdd73803033e468d60b50a7212731, type: 3}
+  A: 5
+  B: 8
+  C: 10
